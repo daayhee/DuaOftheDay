@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Projek Doa - Aplikasi</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <h1>🌷 Projek Doa</h1>
+    <div class="top-nav">
+      <a href="index.html">Laman Utama</a>
+      <a href="doaofday.html">Doa of the Day</a>
+      <a href="history.html">Sejarah</a>
+    </div>
+
+    <section id="authSection">
+      <div class="box">
+        <h2>Daftar</h2>
+        <input id="regEmail" type="email" placeholder="Email" required>
+        <input id="regPass" type="password" placeholder="Password" required>
+        <button id="registerBtn" type="button">Daftar</button>
+      </div>
+
+      <div class="box">
+        <h2>Login</h2>
+        <input id="logEmail" type="email" placeholder="Email" required>
+        <input id="logPass" type="password" placeholder="Password" required>
+        <button id="loginBtn" type="button">Login</button>
+      </div>
+    </section>
+
+    <section id="appSection" class="hidden">
+      <div class="box">
+        <div class="app-header">
+          <div>
+            <h2>Selamat datang, <span id="userLabel"></span>!</h2>
+            <p>Pilih emosi anda untuk mendapatkan doa yang lembut dan menenangkan.</p>
+          </div>
+          <button id="logoutBtn" type="button">Logout</button>
+        </div>
+
+        <div class="button-row">
+          <button type="button" data-emotion="marah">Marah</button>
+          <button type="button" data-emotion="sedih">Sedih</button>
+          <button type="button" data-emotion="happy">Happy</button>
+          <button type="button" data-emotion="risau">Risau</button>
+          <button type="button" data-emotion="tenang">Tenang</button>
+          <button type="button" data-emotion="syukur">Syukur</button>
+          <button type="button" data-emotion="teruja">Teruja</button>
+        </div>
+
+        <div id="result" class="result-card"></div>
+      </div>
+    </section>
+
+    <p id="status" class="status"></p>
+  </div>
+</body>
+</html>
